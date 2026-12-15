@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wasl Agents — وصل</title>
+<link rel="canonical" href="index-ar.html">
+<link rel="alternate" hreflang="ar" href="index-ar.html">
+<link rel="alternate" hreflang="en" href="en.html">
+<link rel="alternate" hreflang="fr" href="index-fr.html">
+<script>
+/* the bare domain opens the Arabic page; a language the visitor chose before still wins */
+(function () {
+  try {
+    var target = "index-ar.html";
+    var stored = localStorage.getItem("wasl-lang");
+    if (stored === "index.html") { stored = "en.html"; }
+    if (stored === "index-ar.html" || stored === "en.html" || stored === "index-fr.html") { target = stored; }
+    location.replace(target);
+  } catch (e) {}
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=index-ar.html"></noscript>
+</head>
+<body style="margin:0;font:16px/1.6 system-ui,sans-serif;background:#070A12;color:#E8C872;display:flex;min-height:100vh;align-items:center;justify-content:center">
+<p><a style="color:#E8C872" href="index-ar.html">العربية</a> · <a style="color:#E8C872" href="en.html">English</a> · <a style="color:#E8C872" href="index-fr.html">Français</a></p>
+</body>
+</html>
